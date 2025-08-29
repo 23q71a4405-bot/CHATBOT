@@ -1,0 +1,13 @@
+{
+  "greetings": {
+    "hello": "Hi there! How can I help you?",
+    "hi": "Hello! What can I do for you?",
+    "hey": "Hey! How can I assist you?"
+  },
+  "farewell": {
+    "bye": "Goodbye! Have a great day!",
+    "see you": "See you later!",
+    "take care": "Take care!"
+  },
+  "default": "I'm not sure how to respond to that. Can you rephrase?"
+}
